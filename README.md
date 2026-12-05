@@ -2,8 +2,7 @@
 
 | **Name: JAZLYNBRIONNA A** |  | **Reg. No.: 26016009** |  |
 |---|---|---|---|
-| **Date: 05.12.2026** | | **Batch / Section: 26ODJ084<img width="985" height="1600" alt="EXP1KVL" src="https://github.com/user-attachments/assets/46f2a60c-3974-49db-9279-6fa44ac61aeb" />
-** | |
+| **Date: 05.12.2026** | | **Batch / Section: 26ODJ084** | |
 
 ---
 
@@ -60,7 +59,6 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ### B. KCL circuit diagram
 
 *[ Insert the KCL circuit diagram here ]*
-<img width="1920" height="1080" alt="Screenshot 2026-10-01 162233" src="https://github.com/user-attachments/assets/2bd9e0fe-dfb6-42ad-80f7-32e7748fe473" />
 <img width="2211" height="2942" alt="EXP1KCL" src="https://github.com/user-attachments/assets/89942365-b5bb-4962-ab5c-8a7fcad4dd52" />
 
 
@@ -73,7 +71,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ### A. KVL simulation
 
 *[ Paste the Proteus KVL simulation screenshot here ]*
-![Uploading Screenshot 2026-10-01 162233.png…]()
+<img width="1920" height="1080" alt="Screenshot 2026-10-01 162233" src="https://github.com/user-attachments/assets/8ad37ad0-9fd9-400b-aaa2-3470c7e54e77" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
